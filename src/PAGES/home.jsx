@@ -11,11 +11,11 @@ import img2 from "../PAGES/business.avif"
 import img3 from "../PAGES/retaurant.jpg"
 import semi1 from "../PAGES/se1.jpg"
 import semi2 from "../PAGES/se2.jpg"
-import semi3 from "../PAGES/se3.jpg"
+import semi3 from "../PAGES/se3.jpg" 
 import comm1 from "../PAGES/yerman.jpg"
 import comm20 from "../PAGES/com20.jpg"
 import comm3 from "../PAGES/com-1.jpg"
-import comm4 from "../PAGES/com4.jpg"
+import comm4 from "../PAGES/com24.jpg"
 
 
 function Home() {

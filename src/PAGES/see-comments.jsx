@@ -3,12 +3,12 @@ import comm1 from "../PAGES/yerman.jpg"
 import comm20 from "../PAGES/com20.jpg"
 import comm3 from "../PAGES/com-1.jpg"
 import comm24 from "../PAGES/com24.jpg"
-import comm5 from "../PAGES/yerman.jpg"
+import comm5 from "../PAGES/se1.jpg"
 import comm6 from "../PAGES/girl-park.jpg"
-import comm7 from "../PAGES/ziyech.jpg"
-import comm8 from "../PAGES/ziyech.jpg"
-import comm9 from "../PAGES/com8.jpg"
-import comm10 from "../PAGES/ziyech.jpg"
+import comm7 from "../PAGES/rest3.jpg"
+import comm8 from "../PAGES/port3.jpg"
+import comm9 from "../PAGES/port2.jpg"
+import comm10 from "../PAGES/port1.jpg"
 import { NavLink } from "react-router-dom"
 
 function MoreComments() {
@@ -43,33 +43,33 @@ function MoreComments() {
             />    
             <Comments
                 bgcolor="bg-blue-300 hover:bg-blue-500"
+                commentImg={comm6}
+                commentTitle="Alina"
+            />    
+            <Comments
+                bgcolor="bg-blue-300 hover:bg-blue-500"
+                commentImg={comm10}
+                commentTitle="Eng moha"
+            />    
+            <Comments
+                bgcolor="bg-blue-300 hover:bg-blue-500"
+                commentImg={comm7}
+                commentTitle="David"
+            />    
+            <Comments
+                bgcolor="bg-blue-300 hover:bg-blue-500"
+                commentImg={comm9}
+                commentTitle="Rice"
+            />    
+            <Comments
+                bgcolor="bg-blue-300 hover:bg-blue-500"
                 commentImg={comm5}
                 commentTitle="Eng Yoonis"
             />    
             <Comments
                 bgcolor="bg-blue-300 hover:bg-blue-500"
-                commentImg={comm10}
-                commentTitle="Eng Ziyech"
-            />    
-            <Comments
-                bgcolor="bg-blue-300 hover:bg-blue-500"
-                commentImg={comm7}
-                commentTitle="Eng Ziyech"
-            />    
-            <Comments
-                bgcolor="bg-blue-300 hover:bg-blue-500"
-                commentImg={comm9}
-                commentTitle="Eng Ziyech"
-            />    
-            <Comments
-                bgcolor="bg-blue-300 hover:bg-blue-500"
-                commentImg={comm6}
-                commentTitle="IQra"
-            />    
-            <Comments
-                bgcolor="bg-blue-300 hover:bg-blue-500"
                 commentImg={comm8}
-                commentTitle="Alina"
+                commentTitle="John"
             />     
  
 
